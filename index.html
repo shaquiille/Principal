@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kayak Location Maurice - Location de Kayaks et Paddles Transparents</title>
+    <meta name="description" content="Location de kayaks transparents 1 et 2 places et paddles transparents à l'île Maurice. Découvrez les fonds marins en toute transparence !">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">🌊 Kayak Maurice</div>
+            <ul class="nav-menu">
+                <li><a href="#accueil" class="nav-link">Accueil</a></li>
+                <li><a href="#produits" class="nav-link">Nos Produits</a></li>
+                <li><a href="#a-propos" class="nav-link">À Propos</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-toggle" aria-label="Menu">
+                ☰
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Explorez les Fonds Marins de l'île Maurice</h1>
+            <p class="hero-subtitle">Location de kayaks et paddles transparents pour une expérience unique</p>
+            <a href="#produits" class="btn btn-primary">Découvrir nos produits</a>
+        </div>
+        <div class="scroll-indicator">↓</div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="produits" class="products">
+        <div class="container">
+            <h2 class="section-title">Nos Produits</h2>
+            <p class="section-subtitle">Des équipements transparents pour observer la vie marine en toute clarté</p>
+
+            <div class="products-grid">
+                <!-- Kayak 1 Place -->
+                <div class="product-card">
+                    <div class="product-icon">🛶</div>
+                    <h3 class="product-title">Kayak 1 Place Transparent</h3>
+                    <p class="product-description">
+                        Idéal pour une exploration en solo. Notre kayak transparent 1 place vous offre une vue panoramique exceptionnelle sur les fonds marins. Stable et facile à manœuvrer, parfait pour les débutants comme les confirmés.
+                    </p>
+                    <ul class="product-features">
+                        <li>✓ Vue à 360° sur les fonds marins</li>
+                        <li>✓ Stable et sécurisé</li>
+                        <li>✓ Pagaie incluse</li>
+                        <li>✓ Gilet de sauvetage fourni</li>
+                    </ul>
+                    <button class="btn btn-secondary" onclick="openContactModal('Kayak 1 Place')">Réserver</button>
+                </div>
+
+                <!-- Kayak 2 Places -->
+                <div class="product-card featured">
+                    <div class="badge">Populaire</div>
+                    <div class="product-icon">🚣</div>
+                    <h3 class="product-title">Kayak 2 Places Transparent</h3>
+                    <p class="product-description">
+                        Parfait pour partager l'expérience à deux ! Notre kayak transparent 2 places combine confort et stabilité. Idéal pour les couples, amis ou parent-enfant. Découvrez ensemble la beauté des lagons mauriciens.
+                    </p>
+                    <ul class="product-features">
+                        <li>✓ Expérience partagée unique</li>
+                        <li>✓ Grande stabilité</li>
+                        <li>✓ 2 pagaies incluses</li>
+                        <li>✓ 2 gilets de sauvetage fournis</li>
+                        <li>✓ Espace de rangement étanche</li>
+                    </ul>
+                    <button class="btn btn-primary" onclick="openContactModal('Kayak 2 Places')">Réserver</button>
+                </div>
+
+                <!-- Paddle Transparent -->
+                <div class="product-card">
+                    <div class="product-icon">🏄</div>
+                    <h3 class="product-title">Paddle Transparent</h3>
+                    <p class="product-description">
+                        Stand-up paddle transparent pour une sensation unique de marcher sur l'eau ! Admirez les poissons et les coraux directement sous vos pieds. Accessible à tous les niveaux.
+                    </p>
+                    <ul class="product-features">
+                        <li>✓ Vision claire des fonds marins</li>
+                        <li>✓ Large et stable</li>
+                        <li>✓ Pagaie réglable incluse</li>
+                        <li>✓ Leash de sécurité fourni</li>
+                        <li>✓ Pompe incluse</li>
+                    </ul>
+                    <button class="btn btn-secondary" onclick="openContactModal('Paddle Transparent')">Réserver</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="a-propos" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Pourquoi Nous Choisir ?</h2>
+                    <p>Située au cœur de l'île Maurice, notre entreprise de location de kayaks et paddles transparents vous offre une expérience unique pour découvrir les magnifiques lagons et la vie marine exceptionnelle de notre île paradisiaque.</p>
+
+                    <div class="features-list">
+                        <div class="feature-item">
+                            <span class="feature-icon">🌟</span>
+                            <div>
+                                <h4>Équipements Premium</h4>
+                                <p>Matériel récent et parfaitement entretenu</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">🏝️</span>
+                            <div>
+                                <h4>Spots Exceptionnels</h4>
+                                <p>Les plus beaux lagons de l'île Maurice</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">👨‍🏫</span>
+                            <div>
+                                <h4>Conseils d'Experts</h4>
+                                <p>Notre équipe vous guide et vous conseille</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">🛡️</span>
+                            <div>
+                                <h4>Sécurité Maximale</h4>
+                                <p>Équipements de sécurité conformes et briefing complet</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <span class="placeholder-text">🏝️<br>Île Maurice</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contactez-Nous</h2>
+            <p class="section-subtitle">Réservez votre aventure dès aujourd'hui !</p>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <div>
+                            <h4>Adresse</h4>
+                            <p>Plage de Trou aux Biches<br>Île Maurice</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📞</span>
+                        <div>
+                            <h4>Téléphone</h4>
+                            <p>+230 XXX XXXX</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">✉️</span>
+                        <div>
+                            <h4>Email</h4>
+                            <p>contact@kayakmaurice.mu</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">🕐</span>
+                        <div>
+                            <h4>Horaires</h4>
+                            <p>Tous les jours : 8h00 - 18h00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Votre nom" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Votre email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" name="phone" placeholder="Votre téléphone" required>
+                    </div>
+                    <div class="form-group">
+                        <select id="product" name="product" required>
+                            <option value="">Sélectionnez un produit</option>
+                            <option value="kayak-1">Kayak 1 Place Transparent</option>
+                            <option value="kayak-2">Kayak 2 Places Transparent</option>
+                            <option value="paddle">Paddle Transparent</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="4" placeholder="Votre message ou dates souhaitées"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Envoyer la demande</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>🌊 Kayak Maurice</h4>
+                    <p>Votre partenaire pour des aventures aquatiques inoubliables à l'île Maurice.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Liens Rapides</h4>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#produits">Nos Produits</a></li>
+                        <li><a href="#a-propos">À Propos</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Suivez-Nous</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="WhatsApp">💬</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Kayak Maurice. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h3>Réserver : <span id="modalProductName"></span></h3>
+            <p>Pour réserver ce produit, veuillez nous contacter :</p>
+            <div class="modal-contact">
+                <p>📞 +230 XXX XXXX</p>
+                <p>✉️ contact@kayakmaurice.mu</p>
+            </div>
+            <button class="btn btn-primary" onclick="scrollToContact()">Formulaire de contact</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
